@@ -1,0 +1,40 @@
+<%- getTemplatePart('header', viewContext) %>
+
+    <section class="hero ">
+        <video autoplay muted loop class="background-video">
+            <source poster="/public/img/hero.png" src="/public/video/prep_center.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="overlay">
+            <div class="container">
+                <h1>The ultimate software solution<br> For prep center management.</h1>
+                <p>Designed by prep center owners<br>Fully featured<br>Get started in seconds</p>
+                <div class="hero-buttons flex ">
+                    <a href="/sign-up" class="btn btn-primary">Start For Free</a>
+                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Features</h2>
+            <div class="feature-list flex">
+                <div class="feature-item">
+                    <img src="/public/images/feature1.png" alt="Feature 1">
+                    <h3>Inventory Management</h3>
+                    <p>Keep track of your inventory in real-time, manage stock levels, and receive alerts for low stock.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="/public/images/feature2.png" alt="Feature 2">
+                    <h3>Order Processing</h3>
+                    <p>Automate your order processing with our intuitive interface, ensuring timely fulfillment and customer satisfaction.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="/public/images/feature3.png" alt="Feature 3">
+                    <h3>Analytics & Reporting</h3>
+                    <p>Gain insights into your business performance with comprehensive analytics and customizable reports.</p>
+                </div>
+            </div>
+        </div>
